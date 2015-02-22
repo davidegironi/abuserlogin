@@ -1,0 +1,61 @@
+﻿#region License
+// Copyright (c) 2014 AvioBrain
+//                    Davide Gironi
+//
+// Please refer to LICENSE file for licensing information.
+#endregion
+
+using System;
+using System.Collections.Generic;
+using System.Text;
+using AB.UserLogin;
+
+namespace AB.UserLogin
+{
+    public class ABUserLogin : IABUserLogin
+    {
+        #region IABUserLogin Members
+
+        public int Id
+        {
+            get { return 1; }
+        }
+
+        public string Username
+        {
+            get { return "Test"; }
+        }
+
+        public string Displayname
+        {
+            get { return "User Test"; }
+        }
+
+        public string LogUsername
+        {
+            get { return "UserTest"; }
+        }
+
+        public bool IsLogin
+        {
+            get { return false; }
+        }
+
+        public bool CanLogout
+        {
+            get { return false; }
+        }
+
+        public void Login()
+        { }
+
+        public void Logout()
+        { }
+
+        public void ShowUserInfoForm()
+        { }
+
+        #endregion
+
+    }
+}
