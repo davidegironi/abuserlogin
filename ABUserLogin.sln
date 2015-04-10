@@ -1,6 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2012
+# Visual Studio 2013
+VisualStudioVersion = 12.0.31101.0
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUserLogin.Debug", "ABUserLogin.Debug\ABUserLogin.Debug.csproj", "{E7902A46-F890-4FC7-8D90-FE52E2C2B5E2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IABUserLogin", "IABUserLogin\IABUserLogin.csproj", "{F47E640B-FB72-40D1-A612-28C3A3BC3702}"
