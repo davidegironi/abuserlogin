@@ -63,8 +63,7 @@ namespace AB.UserLogin
         { }
 
         #endregion
-
-
+        
         public ABUserLogin(params object[] args)
         {
             Id = -1;

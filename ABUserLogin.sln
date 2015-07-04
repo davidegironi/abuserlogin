@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUserLoginFormSample", "AB
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUserLoginTestSample", "ABUserLoginTestSample\ABUserLoginTestSample.csproj", "{D39FD79E-3339-4296-8AC1-E94599F53C73}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUserLoginFaker", "ABUserLoginFaker\ABUserLoginFaker.csproj", "{CA1CBB84-140F-408F-849E-72B0764043B7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{D39FD79E-3339-4296-8AC1-E94599F53C73}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D39FD79E-3339-4296-8AC1-E94599F53C73}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D39FD79E-3339-4296-8AC1-E94599F53C73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA1CBB84-140F-408F-849E-72B0764043B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA1CBB84-140F-408F-849E-72B0764043B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA1CBB84-140F-408F-849E-72B0764043B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA1CBB84-140F-408F-849E-72B0764043B7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
