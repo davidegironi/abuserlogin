@@ -50,6 +50,11 @@ namespace AB.UserLogin
         public void ShowUserInfoForm()
         { }
 
+        public bool IsPermissionsEnabled
+        {
+            get { return false; }
+        }
+
         #endregion
 
     }

@@ -16,13 +16,15 @@ namespace AB.UserLogin.Test
 
             userLogin.Login();
             
-            Console.WriteLine("IsLogin:     " + userLogin.IsLogin);
-            Console.WriteLine("CanLogout:   " + userLogin.CanLogout);
+            Console.WriteLine("IsLogin:               " + userLogin.IsLogin);
+            Console.WriteLine("CanLogout:             " + userLogin.CanLogout);
 
-            Console.WriteLine("Id:          " + userLogin.Id);
-            Console.WriteLine("Username:    " + userLogin.Username);
-            Console.WriteLine("Displayname: " + userLogin.Displayname);
-            Console.WriteLine("LogUsername: " + userLogin.LogUsername);
+            Console.WriteLine("Id:                    " + userLogin.Id);
+            Console.WriteLine("Username:              " + userLogin.Username);
+            Console.WriteLine("Displayname:           " + userLogin.Displayname);
+            Console.WriteLine("LogUsername:           " + userLogin.LogUsername);
+
+            Console.WriteLine("IsPermissionsEnabled : " + userLogin.IsPermissionsEnabled);
 
             userLogin.ShowUserInfoForm();
 

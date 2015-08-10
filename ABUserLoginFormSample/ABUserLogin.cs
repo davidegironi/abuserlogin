@@ -12,6 +12,7 @@ namespace AB.UserLogin
 {
     public class ABUserLogin : IABUserLogin
     {
+
         #region IABUserLogin Members
 
         public int Id
@@ -61,6 +62,11 @@ namespace AB.UserLogin
 
         public void ShowUserInfoForm()
         { }
+
+        public bool IsPermissionsEnabled
+        {
+            get { return true; }
+        }
 
         #endregion
         

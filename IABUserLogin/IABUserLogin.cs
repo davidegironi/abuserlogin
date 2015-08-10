@@ -20,5 +20,6 @@ namespace AB.UserLogin
         void Login();
         void Logout();
         void ShowUserInfoForm();
+        bool IsPermissionsEnabled { get; }
     }
 }
