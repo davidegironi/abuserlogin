@@ -9,6 +9,7 @@ namespace AB.UserLogin
 {
     public class ABUserLogin : IABUserLogin
     {
+
         #region IABUserLogin Members
 
         public int Id

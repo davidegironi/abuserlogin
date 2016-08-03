@@ -28,7 +28,7 @@ namespace AB.UserLogin
         {
             get { return ""; }
         }
-        
+
         public bool IsLogin
         {
             get { return false; }
