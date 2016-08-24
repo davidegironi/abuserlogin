@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Configuration;
 using System.Linq;
-using AB.UserLogin;
 
 namespace AB.UserLogin.Test
 {
@@ -14,8 +13,9 @@ namespace AB.UserLogin.Test
             object[] assemblyArgs = ConfigurationManager.AppSettings.AllKeys.Where(key => key.StartsWith("userLoginArgs")).Select(key => ConfigurationManager.AppSettings[key]).ToArray();
             IABUserLogin userLogin = ABUserLoginInstantiator.CreateUserLoginInstance(assemblyPath, assemblyArgs);
 
-            userLogin.Login();
-            
+            string[] errors = new string[] { };
+            userLogin.Login(ref errors, null);
+
             Console.WriteLine("IsLogin:               " + userLogin.IsLogin);
             Console.WriteLine("CanLogout:             " + userLogin.CanLogout);
 

@@ -15,7 +15,7 @@ namespace AB.UserLogin
         string LogUsername { get; }
         bool IsLogin { get; }
         bool CanLogout { get; }
-        void Login();
+        void Login(ref string[] errors, params object[] values);
         void Logout();
         void ShowUserInfoForm();
         bool IsPermissionsEnabled { get; }

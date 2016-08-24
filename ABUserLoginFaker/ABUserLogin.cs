@@ -5,6 +5,7 @@
 // Please refer to LICENSE file for licensing information.
 #endregion
 
+
 namespace AB.UserLogin
 {
     public class ABUserLogin : IABUserLogin
@@ -42,8 +43,10 @@ namespace AB.UserLogin
             get { return false; }
         }
 
-        public void Login()
-        { }
+        public void Login(ref string[] errors, params object[] values)
+        {
+            errors = new string[] { };
+        }
 
         public void Logout()
         { }
@@ -57,6 +60,9 @@ namespace AB.UserLogin
         }
 
         #endregion
+
+        public ABUserLogin()
+        { }
 
     }
 }

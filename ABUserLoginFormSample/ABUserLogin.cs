@@ -5,8 +5,6 @@
 // Please refer to LICENSE file for licensing information.
 #endregion
 
-using System;
-using System.Windows.Forms;
 
 namespace AB.UserLogin
 {
@@ -20,25 +18,25 @@ namespace AB.UserLogin
             get;
             protected set;
         }
-        
+
         public string Username
         {
             get;
             protected set;
         }
-        
+
         public string Displayname
         {
             get;
             protected set;
         }
-        
+
         public string LogUsername
         {
             get;
             protected set;
         }
-        
+
         public bool IsLogin
         {
             get
@@ -47,8 +45,9 @@ namespace AB.UserLogin
             }
         }
 
-        public void Login()
+        public void Login(ref string[] errors, params object[] values)
         {
+            errors = new string[] { };
             new FormLogin(this).ShowDialog();
         }
 
@@ -69,7 +68,7 @@ namespace AB.UserLogin
         }
 
         #endregion
-        
+
         public ABUserLogin(params object[] args)
         {
             Id = -1;
@@ -77,12 +76,12 @@ namespace AB.UserLogin
             Displayname = null;
             LogUsername = null;
         }
-                
+
         internal void SetId(int id)
         {
             Id = id;
         }
-        
+
         internal void SetUsername(string username)
         {
             Username = username;
@@ -95,9 +94,8 @@ namespace AB.UserLogin
 
         internal void SetLogUsername(string logUsername)
         {
-            LogUsername = (logUsername.Length > 256 ? logUsername.Substring(0, 256 - 3) + "..." : logUsername); 
+            LogUsername = (logUsername.Length > 256 ? logUsername.Substring(0, 256 - 3) + "..." : logUsername);
         }
 
-        
     }
 }

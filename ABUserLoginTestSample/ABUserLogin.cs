@@ -41,8 +41,10 @@ namespace AB.UserLogin
             get { return false; }
         }
 
-        public void Login()
-        { }
+        public void Login(ref string[] errors, params object[] values)
+        {
+            errors = new string[] { };
+        }
 
         public void Logout()
         { }
