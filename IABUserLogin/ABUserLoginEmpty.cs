@@ -29,22 +29,83 @@ namespace AB.UserLogin
             get { return ""; }
         }
 
+        public bool CanLogin
+        {
+            get { return false; }
+        }
+
+        public bool Login(string request, ref string[] errors)
+        {
+            errors = new string[] { };
+            return false;
+        }
+
         public bool IsLogin
         {
             get { return false; }
         }
 
-        public void Login(ref string[] errors, params object[] values)
-        {
-            errors = new string[] { };
-        }
-
-        public void Logout()
-        { }
-
         public bool CanLogout
         {
             get { return false; }
+        }
+
+        public bool Logout()
+        {
+            return false;
+        }
+
+        public bool IsLogout
+        {
+            get { return true; }
+        }
+
+        public bool CanSignUp
+        {
+            get { return false; }
+        }
+
+        public bool SignUp(string request, ref string[] messages, ref string[] errors)
+        {
+            messages = new string[] { };
+            errors = new string[] { };
+            return false;
+        }
+
+        public bool CanSignOut
+        {
+            get { return false; }
+        }
+
+        public bool SignOut(string request, ref string[] messages, ref string[] errors)
+        {
+            messages = new string[] { };
+            errors = new string[] { };
+            return false;
+        }
+
+        public bool CanChangeParameter(string request)
+        {
+            return false;
+        }
+
+        public bool ChangeParameter(string request, ref string[] messages, ref string[] errors)
+        {
+            messages = new string[] { };
+            errors = new string[] { };
+            return false;
+        }
+
+        public bool CanRestoreParameter(string request)
+        {
+            return false;
+        }
+
+        public bool RestoreParameter(string request, ref string[] messages, ref string[] errors)
+        {
+            messages = new string[] { };
+            errors = new string[] { };
+            return false;
         }
 
         public void ShowUserInfoForm()

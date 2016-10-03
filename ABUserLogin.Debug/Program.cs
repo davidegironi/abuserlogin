@@ -14,10 +14,17 @@ namespace AB.UserLogin.Test
             IABUserLogin userLogin = ABUserLoginInstantiator.CreateUserLoginInstance(assemblyPath, assemblyArgs);
 
             string[] errors = new string[] { };
-            userLogin.Login(ref errors, null);
+            userLogin.Login(null, ref errors);
 
+            Console.WriteLine("CanLogin:              " + userLogin.CanLogin);
             Console.WriteLine("IsLogin:               " + userLogin.IsLogin);
             Console.WriteLine("CanLogout:             " + userLogin.CanLogout);
+            Console.WriteLine("IsLogout:              " + userLogin.IsLogout);
+
+            Console.WriteLine("CanSignUp:             " + userLogin.CanSignUp);
+            Console.WriteLine("CanSignOut:            " + userLogin.CanSignOut);
+            Console.WriteLine("CanChangeParameter:    " + userLogin.CanChangeParameter("parameter"));
+            Console.WriteLine("CanRestoreParameter:   " + userLogin.CanRestoreParameter("parameter"));
 
             Console.WriteLine("Id:                    " + userLogin.Id);
             Console.WriteLine("Username:              " + userLogin.Username);
