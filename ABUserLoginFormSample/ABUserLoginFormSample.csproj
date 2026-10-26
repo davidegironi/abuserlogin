@@ -7,9 +7,6 @@
     <FileVersion>1.3.30307.0</FileVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="System.Windows.Forms" />
-  </ItemGroup>
-  <ItemGroup>
     <Compile Update="FormLogin.cs">
       <SubType>Form</SubType>
     </Compile>
