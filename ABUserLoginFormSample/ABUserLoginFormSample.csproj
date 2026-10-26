@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net472</TargetFrameworks>
+    <TargetFrameworks>net472;netcoreapp3.1;net8.0-windows</TargetFrameworks>
     <RootNamespace>AB.UserLogin</RootNamespace>
     <Version>1.3.30307.0</Version>
     <AssemblyVersion>1.3.30307.0</AssemblyVersion>
