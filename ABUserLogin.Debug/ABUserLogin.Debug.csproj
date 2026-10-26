@@ -1,16 +1,24 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net472;net8.0</TargetFrameworks>
+    <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.UserLogin.Test</RootNamespace>
     <OutputType>Exe</OutputType>
     <Version>1.3.30307.0</Version>
     <AssemblyVersion>1.3.30307.0</AssemblyVersion>
     <FileVersion>1.3.30307.0</FileVersion>
   </PropertyGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\IABUserLogin\IABUserLogin.csproj" />
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp3.1'">
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="6.0.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.14" />
+    <ProjectReference Include="..\IABUserLogin\IABUserLogin.csproj" />
   </ItemGroup>
 </Project>
