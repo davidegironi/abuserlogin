@@ -3,10 +3,43 @@
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.UserLogin</RootNamespace>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <Version>1.3.32226.1</Version>
-    <AssemblyVersion>1.3.32226.1</AssemblyVersion>
-    <FileVersion>1.3.32226.1</FileVersion>
+    <Version>1.3.32309.1</Version>
+    <AssemblyVersion>1.3.32309.1</AssemblyVersion>
+    <FileVersion>1.3.32309.1</FileVersion>
+    <AssemblyTitle>ABUserLoginFaker</AssemblyTitle>
+    <Title>User Login Faker</Title>
+    <Product>User Login Faker</Product>
+    <Description>User Login library Faker</Description>
+    <Authors>Davide Gironi</Authors>
+    <Company>AvioBrain</Company>
+    <Copyright>Copyright (c) Davide Gironi, 2015</Copyright>
+    <RepositoryUrl>https://github.com/davidegironi/abuserlogin</RepositoryUrl>
+    <PackageId>AvioBrain.UserLoginFaker</PackageId>
+    <PackageTags>user, login, library</PackageTags>
+    <PackageProjectUrl>https://github.com/davidegironi/abuserlogin</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageIcon>ico_luilib.png</PackageIcon>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
   </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\License\LICENSE">
+      <Pack>True</Pack>
+      <PackagePath>
+      </PackagePath>
+    </None>
+    <None Include="..\README.md" Link="README.md">
+      <Pack>True</Pack>
+      <PackagePath>
+      </PackagePath>
+    </None>
+    <None Include="Resources\Images\ico_luilib.png">
+      <Pack>True</Pack>
+      <PackagePath>
+      </PackagePath>
+    </None>
+  </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
