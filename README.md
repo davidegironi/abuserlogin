@@ -1,7 +1,7 @@
 About
 ===
 
-**ABUserLogin** is User Login helper library.
+**ABUserLogin** defines a pluggable .NET user-login interface with sample and test implementations.
 
 ## Development
 
