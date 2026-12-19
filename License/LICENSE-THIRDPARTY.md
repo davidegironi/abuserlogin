@@ -10,7 +10,7 @@ Projects scanned: 4. Package/version entries: 12.
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
 | Microsoft.Win32.SystemEvents | 6.0.0 | Transitive | netcoreapp3.1 | ABUserLogin.Debug.csproj | MIT | NuGet expression; verify package terms |
-| System.Configuration.ConfigurationManager | 6.0.0 | Direct | netcoreapp3.1 | ABUserLogin.Debug.csproj | MIT | NuGet expression; verify package terms |
+| System.Configuration.ConfigurationManager | 6.0.1 | Direct | netcoreapp3.1 | ABUserLogin.Debug.csproj | MIT | NuGet expression; verify package terms |
 | System.Configuration.ConfigurationManager | 8.0.1 | Direct | net8.0 | ABUserLogin.Debug.csproj | MIT | NuGet expression; verify package terms |
 | System.Diagnostics.EventLog | 8.0.1 | Transitive | net8.0 | ABUserLogin.Debug.csproj | MIT | NuGet expression; verify package terms |
 | System.Drawing.Common | 6.0.0 | Transitive | netcoreapp3.1 | ABUserLogin.Debug.csproj | MIT | NuGet expression; verify package terms |
